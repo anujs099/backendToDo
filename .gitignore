@@ -1,0 +1,15 @@
+.env
+.env.local
+
+/node_modules
+/dist
+/build
+.DS_Store
+npm-debug.log
+yarn-error.log
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock      
